@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Shine Car Wash - Services</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<style>
+.package {
+  background-color: lightyellow;
+  border-left: 8px solid gold;
+}
+.note {
+  font-style: italic;
+  color: gray;
+}
+</style>
+</head>
+<body>
+
+<div id="header">
+  <img src="images/logo.png" alt="Shine logo" width="50" height="50">
+  <h1>Shine Car Wash</h1>
+  <p>Shining Clean</p>
+</div>
+
+<div id="menu">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services and Prices</a>
+  <a href="booking.html">Book a Wash</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact Us</a>
+</div>
+
+<div id="content">
+
+  <div class="box">
+    <h2>Services and Prices</h2>
+    <table>
+      <tr>
+        <th>Service</th>
+        <th>Sedan</th>
+        <th>SUV</th>
+        <th>Time</th>
+      </tr>
+      <tr>
+        <td>Exterior wash</td>
+        <td>30 SAR</td>
+        <td>40 SAR</td>
+        <td>20 min</td>
+      </tr>
+      <tr>
+        <td>Full wash</td>
+        <td>55 SAR</td>
+        <td>70 SAR</td>
+        <td>40 min</td>
+      </tr>
+      <tr>
+        <td>Polish and wax</td>
+        <td>150 SAR</td>
+        <td>190 SAR</td>
+        <td>90 min</td>
+      </tr>
+    </table>
+    <p class="note">Mobile wash at your home or office: add 25 SAR to any service.</p>
+  </div>
+
+  <div class="box">
+    <h2>What is included?</h2>
+    <p class="question" onclick="showAnswer('a1')">+ Exterior wash</p>
+    <p id="a1" style="display:none">Rinse, foam wash, hand dry, and cleaning the tyres and rims.</p>
+    <p class="question" onclick="showAnswer('a2')">+ Full wash</p>
+    <p id="a2" style="display:none">Everything in the exterior wash, plus vacuum, dashboard and inside windows.</p>
+    <p class="question" onclick="showAnswer('a3')">+ Polish and wax</p>
+    <p id="a3" style="display:none">Everything in the full wash, plus machine polish and a wax layer to protect the paint.</p>
+  </div>
+
+  <div class="box package">
+    <h2>Monthly Package: Shine 4</h2>
+    <p>Four full washes every month for only <b>179 SAR</b>.</p>
+    <p>How many full washes do you need every month?</p>
+    <input type="number" id="washes" value="4">
+    <button class="button" onclick="calculateSavings()">Calculate</button>
+    <p id="savings"></p>
+  </div>
+</div>
+
+<div id="footer">
+  <p>Copyright 2026 Shine Car Wash, Riyadh - Today is <span id="date"></span></p>
+  <p><a href="index.html">Home</a> | <a href="services.html">Services</a> | <a href="booking.html">Book</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+</div>
+
+<script>
+showDate();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Shine Car Wash - Book a Wash</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+</head>
+<body>
+
+<div id="header">
+  <img src="images/logo.png" alt="Shine logo" width="50" height="50">
+  <h1>Shine Car Wash</h1>
+  <p>Shining Clean</p>
+</div>
+
+<div id="menu">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services and Prices</a>
+  <a href="booking.html">Book a Wash</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact Us</a>
+</div>
+
+<div id="content">
+
+  <div class="box">
+    <h2>Book a Wash</h2>
+    <form>
+      <label>Full name:</label><br>
+      <input type="text" id="name"><br>
+
+      <label>Phone number:</label><br>
+      <input type="text" id="phone" placeholder="05XXXXXXXX"><br>
+
+      <label>Service:</label><br>
+      <select id="service">
+        <option value="">-- Choose --</option>
+        <option>Exterior wash</option>
+        <option>Full wash</option>
+        <option>Polish and wax</option>
+      </select><br>
+
+      <label>Car size:</label><br>
+      <select id="size">
+        <option>Sedan</option>
+        <option>SUV</option>
+      </select><br>
+
+      <label>Date:</label><br>
+      <input type="date" id="day"><br>
+
+      <label>Time:</label><br>
+      <select id="time">
+        <option>8:00 AM</option>
+        <option>10:00 AM</option>
+        <option>12:00 PM</option>
+        <option>4:00 PM</option>
+        <option>6:00 PM</option>
+        <option>8:00 PM</option>
+      </select><br>
+
+      <input type="checkbox" id="mobile" onclick="showAddress()" style="width:auto"> Mobile wash (+25 SAR)<br>
+
+      <div id="addressBox" style="display:none">
+        <label>Address:</label><br>
+        <textarea id="address" rows="3"></textarea>
+      </div>
+
+      <p>Total: <span id="total">0 SAR</span></p>
+      <button type="button" class="button" onclick="calculatePrice()">Show Price</button>
+      <button type="button" class="button" onclick="bookWash()">Confirm Booking</button>
+    </form>
+  </div>
+
+  <div id="result" style="display:none"></div>
+</div>
+
+<div id="footer">
+  <p>Copyright 2026 Shine Car Wash, Riyadh - Today is <span id="date"></span></p>
+  <p><a href="index.html">Home</a> | <a href="services.html">Services</a> | <a href="booking.html">Book</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+</div>
+
+<script>
+showDate();
+</script>
+
+</body>
+</html>

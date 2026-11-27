@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Shine Car Wash - Contact Us</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+</head>
+<body>
+
+<div id="header">
+  <img src="images/logo.png" alt="Shine logo" width="50" height="50">
+  <h1>Shine Car Wash</h1>
+  <p>Shining Clean</p>
+</div>
+
+<div id="menu">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services and Prices</a>
+  <a href="booking.html">Book a Wash</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact Us</a>
+</div>
+
+<div id="content">
+
+  <div class="box">
+    <h2>Contact Us</h2>
+    <table>
+      <tr>
+        <th>Address</th>
+        <td>North Riyadh, Saudi Arabia</td>
+      </tr>
+      <tr>
+        <th>Working hours</th>
+        <td>Every day, 8:00 AM to 11:00 PM</td>
+      </tr>
+      <tr>
+        <th>Phone</th>
+        <td>0503226655</td>
+      </tr>
+      <tr>
+        <th>Email</th>
+        <td><a href="mailto:202520313@yu.edu.sa">202520313@yu.edu.sa</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="box">
+    <h2>Send us a message</h2>
+    <form>
+      <label>Name:</label><br>
+      <input type="text" id="contactName"><br>
+      <label>Email:</label><br>
+      <input type="email" id="contactEmail"><br>
+      <label>Message:</label><br>
+      <textarea id="message" rows="4"></textarea><br>
+      <button type="button" class="button" onclick="sendMessage()">Send</button>
+    </form>
+  </div>
+
+  <div class="box">
+    <h2>Questions</h2>
+    <p class="question" onclick="showAnswer('q1')">+ Do I need to be home for a mobile wash?</p>
+    <p id="q1" style="display:none">No. You can leave the keys with the building guard.</p>
+    <p class="question" onclick="showAnswer('q2')">+ Can I cancel my booking?</p>
+    <p id="q2" style="display:none">Yes, call us at least two hours before your booking time.</p>
+  </div>
+</div>
+
+<div id="footer">
+  <p>Copyright 2026 Shine Car Wash, Riyadh - Today is <span id="date"></span></p>
+  <p><a href="index.html">Home</a> | <a href="services.html">Services</a> | <a href="booking.html">Book</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+</div>
+
+<script>
+showDate();
+</script>
+
+</body>
+</html>

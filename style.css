@@ -1,0 +1,133 @@
+/* Shine Car Wash - external style sheet */
+
+body {
+  margin: 0px;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  color: black;
+  background-color: aliceblue;
+}
+
+/* header */
+#header {
+  background-color: #0066cc;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+#header h1 {
+  margin: 0px;
+  font-size: 36px;
+}
+
+#header p {
+  margin: 5px;
+  font-size: 20px;
+  font-style: italic;
+}
+
+/* menu */
+#menu {
+  background-color: navy;
+  text-align: center;
+  padding: 10px;
+}
+
+#menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0px 15px;
+}
+
+#menu a:hover {
+  color: gold;
+}
+
+/* page content */
+#content {
+  width: 80%;
+  margin: 20px auto;
+}
+
+.box {
+  background-color: white;
+  border: 1px solid lightgray;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #0066cc;
+}
+
+.center {
+  text-align: center;
+}
+
+.button {
+  background-color: gold;
+  color: navy;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 10px 20px;
+  border: 2px solid navy;
+  text-decoration: none;
+}
+
+/* tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid gray;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #0066cc;
+  color: white;
+}
+
+/* forms */
+input, select, textarea {
+  width: 60%;
+  padding: 6px;
+  margin: 5px 0px 12px 0px;
+  font-size: 15px;
+}
+
+#total {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0066cc;
+}
+
+#result {
+  background-color: lightyellow;
+  border: 2px dashed orange;
+  padding: 10px;
+}
+
+.question {
+  color: navy;
+  font-weight: bold;
+}
+
+/* footer */
+#footer {
+  background-color: #333333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+#footer a {
+  color: gold;
+}
